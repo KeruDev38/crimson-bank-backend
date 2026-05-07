@@ -60,7 +60,7 @@ jobs:
         run: mvn -B -ntp package -DskipTests
 
       - name: Upload application artifact
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: neobank-api-jar
           path: target/*.jar
